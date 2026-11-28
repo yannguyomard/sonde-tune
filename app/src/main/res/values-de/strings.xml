@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
+<resources>
+    <string name="support_desc">ACCORDe unterstützen (freiwillig)</string>
+    <string name="settings">Einstellungen</string>
+    <string name="mode_instrument">Instrument</string>
+    <string name="mode_chromatic">Chromatisch</string>
+    <string name="footer" formatted="true">"%1$s4 = %2$.0f Hz  ·  TOLERANZ ± %3$d ¢"</string>
+    <string name="mic_needed">Mikrofonzugriff nötig,\num dein Instrument zu hören\n\nzum Erlauben tippen</string>
+    <string name="err_mic_open">Mikrofon kann nicht geöffnet werden</string>
+    <string name="err_mic_read">Mikrofonaufnahme unterbrochen</string>
+    <string name="err_mic_unavailable">Mikrofon nicht verfügbar</string>
+    <string name="delete_q" formatted="true">„%s“ löschen?</string>
+    <string name="delete">Löschen</string>
+    <string name="create_tuning">"+  Stimmung erstellen"</string>
+    <string name="long_press_delete">Eigene Stimmung lange drücken, um sie zu löschen.</string>
+    <string name="picker_title">Instrument &amp; Stimmung</string>
+    <string name="name_label">Name</string>
+    <string name="name_hint">Meine Stimmung</string>
+    <string name="notes_label">Töne, vom tiefsten zum höchsten</string>
+    <string name="notes_help">Buchstaben oder Do-Re-Mi: E2, F#3, Bb1, Sol2, Re#3…</string>
+    <string name="notes_bad">Ton nicht lesbar: erst Buchstabe, dann Oktave, z. B. E2 oder F#3.</string>
+    <string name="check_notes">Töne prüfen</string>
+    <string name="custom_default" formatted="true">Eigene %s</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="save">Speichern</string>
+    <string name="new_tuning">Neue Stimmung</string>
+    <string name="ref_label">Kammerton (A4)</string>
+    <string name="ref_hint">Wert antippen für 440 Hz. Barock: 415 Hz.</string>
+    <string name="notation">Notation</string>
+    <string name="notation_latin">Do Re Mi</string>
+    <string name="accidentals">Vorzeichen</string>
+    <string name="sharps">Kreuze ♯</string>
+    <string name="flats">Bs ♭</string>
+    <string name="tolerance">Toleranz „gestimmt“</string>
+    <string name="about" formatted="true">ACCORDe %s · kostenlos, ohne Werbung, ohne Tracking. Der Mikrofonton wird auf dem Telefon analysiert und nie gespeichert oder gesendet.</string>
+    <string name="support_title">ACCORDe unterstützen</string>
+    <string name="support_body">Die App ist und bleibt komplett kostenlos, mit allen Funktionen. Wenn sie dir hilft, kannst du auf Tipeee einen Betrag deiner Wahl beisteuern. Ganz freiwillig.</string>
+    <string name="support_button">Auf Tipeee beitragen</string>
+    <string name="thanks_title">Danke, dass du ACCORDe nutzt</string>
+    <string name="string_locked" formatted="true">SAITE %d · FIXIERT</string>
+    <string name="strings_auto">SAITEN · AUTO-ERKENNUNG</string>
+    <string name="long_press_listen">LANG DRÜCKEN: HÖREN</string>
+    <string name="play_note">Spiel einen Ton</string>
+    <string name="in_tune">"GESTIMMT  ✓"</string>
+    <string name="too_low">"ZU TIEF · SPANNEN  ↑"</string>
+    <string name="too_high">"ZU HOCH · LOCKERN  ↓"</string>
+    <plurals name="strings_count">
+        <item quantity="one">%d SAITE</item>
+        <item quantity="other">%d SAITEN</item>
+    </plurals>
+    <plurals name="notes_preview">
+        <item quantity="one">%1$d Saite: %2$s</item>
+        <item quantity="other">%1$d Saiten: %2$s</item>
+    </plurals>
+    <string name="cat_guitare">Gitarre</string>
+    <string name="cat_guitare_7_cordes">7-saitige Gitarre</string>
+    <string name="cat_guitare_8_cordes">8-saitige Gitarre</string>
+    <string name="cat_guitare_12_cordes">12-saitige Gitarre</string>
+    <string name="cat_basse_4_cordes">4-saitiger Bass</string>
+    <string name="cat_basse_5_cordes">5-saitiger Bass</string>
+    <string name="cat_basse_6_cordes">6-saitiger Bass</string>
+    <string name="cat_ukulele">Ukulele</string>
+    <string name="cat_banjo_5_cordes">5-saitiges Banjo</string>
+    <string name="cat_banjo_tenor">Tenorbanjo</string>
+    <string name="cat_violon">Geige</string>
+    <string name="cat_alto">Bratsche</string>
+    <string name="cat_violoncelle">Cello</string>
+    <string name="cat_contrebasse">Kontrabass</string>
+    <string name="cat_viole_de_gambe">Gambe</string>
+    <string name="cat_mandoline">Mandoline</string>
+    <string name="cat_mandole">Mandola</string>
+    <string name="cat_mandoloncelle">Mandocello</string>
+    <string name="cat_bouzouki">Bouzouki</string>
+    <string name="cat_oud">Oud</string>
+    <string name="cat_luth">Laute</string>
+    <string name="cat_charango">Charango</string>
+    <string name="cat_cavaquinho">Cavaquinho</string>
+    <string name="cat_cuatro">Cuatro</string>
+    <string name="cat_balalaika">Balalaika</string>
+    <string name="cat_erhu">Erhu</string>
+    <string name="cat_dobro">Dobro</string>
+    <string name="cat_lap_steel">Lap Steel</string>
+    <string name="cat_mes_accordages">Meine Stimmungen</string>
+    <string name="cat_standard">Standard</string>
+    <string name="cat_demi_ton_plus_bas">Halbton tiefer</string>
+    <string name="cat_un_ton_plus_bas">Ganzton tiefer</string>
+    <string name="cat_open_d_mineur">Open D-Moll</string>
+    <string name="cat_tout_en_quartes">Quarten</string>
+    <string name="cat_tenor">Tenor</string>
+    <string name="cat_sol_grave">Tiefes G</string>
+    <string name="cat_en_re">D-Stimmung</string>
+    <string name="cat_baryton">Bariton</string>
+    <string name="cat_standard_sol_aigu">Standard (hohes G)</string>
+    <string name="cat_sol_modal">G modal</string>
+    <string name="cat_irlandais">Irisch</string>
+    <string name="cat_orchestre">Orchester</string>
+    <string name="cat_grec_4_churs">Griechisch 4-chörig</string>
+    <string name="cat_grec_3_churs">Griechisch 3-chörig</string>
+    <string name="cat_arabe">Arabisch</string>
+    <string name="cat_renaissance_en_sol">Renaissance (G)</string>
+    <string name="cat_basse">Bass</string>
+    <string name="cat_venezuelien">Venezolanisch</string>
+</resources>

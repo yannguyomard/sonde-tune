@@ -10,8 +10,27 @@ final class Notes {
 
     private static final String[] EN_SHARP = {"C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"};
     private static final String[] EN_FLAT = {"C", "D♭", "D", "E♭", "E", "F", "G♭", "G", "A♭", "A", "B♭", "B"};
-    private static final String[] LA_SHARP = {"Do", "Do♯", "Ré", "Ré♯", "Mi", "Fa", "Fa♯", "Sol", "Sol♯", "La", "La♯", "Si"};
-    private static final String[] LA_FLAT = {"Do", "Ré♭", "Ré", "Mi♭", "Mi", "Fa", "Sol♭", "Sol", "La♭", "La", "Si♭", "Si"};
+    private static final String[] LA_SHARP_FR = {"Do", "Do♯", "Ré", "Ré♯", "Mi", "Fa", "Fa♯", "Sol", "Sol♯", "La", "La♯", "Si"};
+    private static final String[] LA_FLAT_FR = {"Do", "Ré♭", "Ré", "Mi♭", "Mi", "Fa", "Sol♭", "Sol", "La♭", "La", "Si♭", "Si"};
+    private static String[] LA_SHARP = LA_SHARP_FR, LA_FLAT = LA_FLAT_FR;
+
+    /** « Ré » s'écrit sans accent hors du français et du portugais (Re en espagnol, italien…). */
+    static void localize(String lang) {
+        boolean accent = lang.equals("fr") || lang.equals("pt");
+        LA_SHARP = accent ? LA_SHARP_FR : noAccent(LA_SHARP_FR);
+        LA_FLAT = accent ? LA_FLAT_FR : noAccent(LA_FLAT_FR);
+    }
+
+    private static String[] noAccent(String[] t) {
+        String[] o = new String[t.length];
+        for (int i = 0; i < t.length; i++) o[i] = t[i].replace("Ré", "Re");
+        return o;
+    }
+
+    /** Langues où la notation Do Ré Mi est la plus courante. */
+    static boolean latinByDefault(String lang) {
+        return lang.equals("fr") || lang.equals("es") || lang.equals("it") || lang.equals("pt");
+    }
 
     /** Notation latine (Do Ré Mi) plutôt qu'anglaise (C D E). */
     static boolean latin = false;

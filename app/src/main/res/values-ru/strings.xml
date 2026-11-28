@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
+<resources>
+    <string name="support_desc">Поддержать ACCORDe (по желанию)</string>
+    <string name="settings">Настройки</string>
+    <string name="mode_instrument">Инструмент</string>
+    <string name="mode_chromatic">Хроматический</string>
+    <string name="footer" formatted="true">"%1$s4 = %2$.0f Гц  ·  ДОПУСК ± %3$d ¢"</string>
+    <string name="mic_needed">Нужен доступ к микрофону,\nчтобы слышать инструмент\n\nнажмите, чтобы разрешить</string>
+    <string name="err_mic_open">Не удаётся открыть микрофон</string>
+    <string name="err_mic_read">Запись с микрофона прервана</string>
+    <string name="err_mic_unavailable">Микрофон недоступен</string>
+    <string name="delete_q" formatted="true">Удалить «%s»?</string>
+    <string name="delete">Удалить</string>
+    <string name="create_tuning">"+  Создать строй"</string>
+    <string name="long_press_delete">Удерживайте свой строй, чтобы удалить его.</string>
+    <string name="picker_title">Инструмент и строй</string>
+    <string name="name_label">Название</string>
+    <string name="name_hint">Мой строй</string>
+    <string name="notes_label">Ноты, от низкой к высокой</string>
+    <string name="notes_help">Буквы или Do-Re-Mi: E2, F#3, Bb1, Sol2, Re#3…</string>
+    <string name="notes_bad">Не удалось прочитать ноту: буква, затем октава, например E2 или F#3.</string>
+    <string name="check_notes">Проверьте ноты</string>
+    <string name="custom_default" formatted="true">Свой %s</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="new_tuning">Новый строй</string>
+    <string name="ref_label">Камертон (A4)</string>
+    <string name="ref_hint">Нажмите на значение, чтобы вернуть 440 Гц. Барокко: 415 Гц.</string>
+    <string name="notation">Обозначения</string>
+    <string name="notation_latin">До Ре Ми</string>
+    <string name="accidentals">Знаки альтерации</string>
+    <string name="sharps">Диезы ♯</string>
+    <string name="flats">Бемоли ♭</string>
+    <string name="tolerance">Допуск «настроено»</string>
+    <string name="about" formatted="true">ACCORDe %s · бесплатно, без рекламы и слежки. Звук микрофона анализируется на телефоне и никогда не записывается и не отправляется.</string>
+    <string name="support_title">Поддержать ACCORDe</string>
+    <string name="support_body">Приложение бесплатно и останется таким, со всеми функциями. Если оно вам полезно, можно поддержать автора на Tipeee любой суммой. Это совершенно необязательно.</string>
+    <string name="support_button">Поддержать на Tipeee</string>
+    <string name="thanks_title">Спасибо, что пользуетесь ACCORDe</string>
+    <string name="string_locked" formatted="true">СТРУНА %d · ЗАКРЕПЛЕНА</string>
+    <string name="strings_auto">СТРУНЫ · АВТООПРЕДЕЛЕНИЕ</string>
+    <string name="long_press_listen">УДЕРЖАТЬ: ПРОСЛУШАТЬ</string>
+    <string name="play_note">Сыграйте ноту</string>
+    <string name="in_tune">"НАСТРОЕНО  ✓"</string>
+    <string name="too_low">"НИЖЕ · НАТЯНУТЬ  ↑"</string>
+    <string name="too_high">"ВЫШЕ · ОСЛАБИТЬ  ↓"</string>
+    <plurals name="strings_count">
+        <item quantity="one">%d СТРУНА</item>
+        <item quantity="few">%d СТРУНЫ</item>
+        <item quantity="many">%d СТРУН</item>
+        <item quantity="other">%d СТРУНЫ</item>
+    </plurals>
+    <plurals name="notes_preview">
+        <item quantity="one">%1$d струна: %2$s</item>
+        <item quantity="few">%1$d струны: %2$s</item>
+        <item quantity="many">%1$d струн: %2$s</item>
+        <item quantity="other">%1$d струны: %2$s</item>
+    </plurals>
+    <string name="cat_guitare">Гитара</string>
+    <string name="cat_guitare_7_cordes">7-струнная гитара</string>
+    <string name="cat_guitare_8_cordes">8-струнная гитара</string>
+    <string name="cat_guitare_12_cordes">12-струнная гитара</string>
+    <string name="cat_basse_4_cordes">4-струнный бас</string>
+    <string name="cat_basse_5_cordes">5-струнный бас</string>
+    <string name="cat_basse_6_cordes">6-струнный бас</string>
+    <string name="cat_ukulele">Укулеле</string>
+    <string name="cat_banjo_5_cordes">5-струнное банджо</string>
+    <string name="cat_banjo_tenor">Тенор-банджо</string>
+    <string name="cat_violon">Скрипка</string>
+    <string name="cat_alto">Альт</string>
+    <string name="cat_violoncelle">Виолончель</string>
+    <string name="cat_contrebasse">Контрабас</string>
+    <string name="cat_viole_de_gambe">Виола да гамба</string>
+    <string name="cat_mandoline">Мандолина</string>
+    <string name="cat_mandole">Мандола</string>
+    <string name="cat_mandoloncelle">Мандоцелло</string>
+    <string name="cat_bouzouki">Бузуки</string>
+    <string name="cat_oud">Уд</string>
+    <string name="cat_luth">Лютня</string>
+    <string name="cat_charango">Чаранго</string>
+    <string name="cat_cavaquinho">Кавакиньо</string>
+    <string name="cat_cuatro">Куатро</string>
+    <string name="cat_balalaika">Балалайка</string>
+    <string name="cat_erhu">Эрху</string>
+    <string name="cat_dobro">Добро</string>
+    <string name="cat_lap_steel">Лэп-стил</string>
+    <string name="cat_mes_accordages">Мои строи</string>
+    <string name="cat_standard">Стандарт</string>
+    <string name="cat_demi_ton_plus_bas">На полтона ниже</string>
+    <string name="cat_un_ton_plus_bas">На тон ниже</string>
+    <string name="cat_open_d_mineur">Open D минор</string>
+    <string name="cat_tout_en_quartes">Квартовый строй</string>
+    <string name="cat_tenor">Тенор</string>
+    <string name="cat_sol_grave">Низкая соль</string>
+    <string name="cat_en_re">Строй ре</string>
+    <string name="cat_baryton">Баритон</string>
+    <string name="cat_standard_sol_aigu">Стандарт (высокая соль)</string>
+    <string name="cat_sol_modal">Модальный соль</string>
+    <string name="cat_irlandais">Ирландский</string>
+    <string name="cat_orchestre">Оркестровый</string>
+    <string name="cat_grec_4_churs">Греческий 4-хорный</string>
+    <string name="cat_grec_3_churs">Греческий 3-хорный</string>
+    <string name="cat_arabe">Арабский</string>
+    <string name="cat_renaissance_en_sol">Ренессансный (соль)</string>
+    <string name="cat_basse">Басовый</string>
+    <string name="cat_venezuelien">Венесуэльский</string>
+</resources>

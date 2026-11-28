@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
+<resources>
+    <string name="support_desc">ACCORDeを応援(任意)</string>
+    <string name="settings">設定</string>
+    <string name="mode_instrument">楽器</string>
+    <string name="mode_chromatic">クロマチック</string>
+    <string name="footer" formatted="true">"%1$s4 = %2$.0f Hz  ·  許容範囲 ± %3$d ¢"</string>
+    <string name="mic_needed">楽器の音を聞くために\nマイクへのアクセスが必要です\n\nタップして許可</string>
+    <string name="err_mic_open">マイクを開けません</string>
+    <string name="err_mic_read">マイク入力が中断されました</string>
+    <string name="err_mic_unavailable">マイクを使用できません</string>
+    <string name="delete_q" formatted="true">「%s」を削除しますか?</string>
+    <string name="delete">削除</string>
+    <string name="create_tuning">"+  チューニングを作成"</string>
+    <string name="long_press_delete">マイチューニングを長押しで削除します。</string>
+    <string name="picker_title">楽器とチューニング</string>
+    <string name="name_label">名前</string>
+    <string name="name_hint">マイチューニング</string>
+    <string name="notes_label">音(低い方から高い方へ)</string>
+    <string name="notes_help">英音名またはドレミ: E2, F#3, Bb1, Sol2, Re#3…</string>
+    <string name="notes_bad">音名を読み取れません: 文字とオクターブを入力 (例: E2、F#3)。</string>
+    <string name="check_notes">音を確認してください</string>
+    <string name="custom_default" formatted="true">カスタム %s</string>
+    <string name="cancel">キャンセル</string>
+    <string name="save">保存</string>
+    <string name="new_tuning">新しいチューニング</string>
+    <string name="ref_label">基準ピッチ (A4)</string>
+    <string name="ref_hint">値をタップで 440 Hz に戻ります。バロック: 415 Hz。</string>
+    <string name="notation">表記</string>
+    <string name="notation_latin">ドレミ</string>
+    <string name="accidentals">変化記号</string>
+    <string name="sharps">シャープ ♯</string>
+    <string name="flats">フラット ♭</string>
+    <string name="tolerance">「合っている」許容範囲</string>
+    <string name="about" formatted="true">ACCORDe %s · 無料・広告なし・トラッキングなし。マイクの音は端末内で解析され、録音や送信は一切されません。</string>
+    <string name="support_title">ACCORDeを応援</string>
+    <string name="support_body">このアプリはすべての機能を含めて、これからもずっと無料です。役に立ったら、Tipeeeで好きな金額を応援できます。まったくの任意です。</string>
+    <string name="support_button">Tipeeeで応援する</string>
+    <string name="thanks_title">ACCORDeをご利用いただきありがとうございます</string>
+    <string name="string_locked" formatted="true">%d弦 · 固定中</string>
+    <string name="strings_auto">弦 · 自動検出</string>
+    <string name="long_press_listen">長押し: 試聴</string>
+    <string name="play_note">音を鳴らしてください</string>
+    <string name="in_tune">"合っています  ✓"</string>
+    <string name="too_low">"低い · 締める  ↑"</string>
+    <string name="too_high">"高い · 緩める  ↓"</string>
+    <plurals name="strings_count">
+        <item quantity="other">%d弦</item>
+    </plurals>
+    <plurals name="notes_preview">
+        <item quantity="other">%1$d弦: %2$s</item>
+    </plurals>
+    <string name="cat_guitare">ギター</string>
+    <string name="cat_guitare_7_cordes">7弦ギター</string>
+    <string name="cat_guitare_8_cordes">8弦ギター</string>
+    <string name="cat_guitare_12_cordes">12弦ギター</string>
+    <string name="cat_basse_4_cordes">4弦ベース</string>
+    <string name="cat_basse_5_cordes">5弦ベース</string>
+    <string name="cat_basse_6_cordes">6弦ベース</string>
+    <string name="cat_ukulele">ウクレレ</string>
+    <string name="cat_banjo_5_cordes">5弦バンジョー</string>
+    <string name="cat_banjo_tenor">テナーバンジョー</string>
+    <string name="cat_violon">バイオリン</string>
+    <string name="cat_alto">ヴィオラ</string>
+    <string name="cat_violoncelle">チェロ</string>
+    <string name="cat_contrebasse">コントラバス</string>
+    <string name="cat_viole_de_gambe">ヴィオラ・ダ・ガンバ</string>
+    <string name="cat_mandoline">マンドリン</string>
+    <string name="cat_mandole">マンドラ</string>
+    <string name="cat_mandoloncelle">マンドチェロ</string>
+    <string name="cat_bouzouki">ブズーキ</string>
+    <string name="cat_oud">ウード</string>
+    <string name="cat_luth">リュート</string>
+    <string name="cat_charango">チャランゴ</string>
+    <string name="cat_cavaquinho">カヴァキーニョ</string>
+    <string name="cat_cuatro">クアトロ</string>
+    <string name="cat_balalaika">バラライカ</string>
+    <string name="cat_erhu">二胡</string>
+    <string name="cat_dobro">ドブロ</string>
+    <string name="cat_lap_steel">ラップスチール</string>
+    <string name="cat_mes_accordages">マイチューニング</string>
+    <string name="cat_standard">スタンダード</string>
+    <string name="cat_demi_ton_plus_bas">半音下げ</string>
+    <string name="cat_un_ton_plus_bas">全音下げ</string>
+    <string name="cat_open_d_mineur">オープンDマイナー</string>
+    <string name="cat_tout_en_quartes">オールフォース</string>
+    <string name="cat_tenor">テナー</string>
+    <string name="cat_sol_grave">Low-G</string>
+    <string name="cat_en_re">Dチューニング</string>
+    <string name="cat_baryton">バリトン</string>
+    <string name="cat_standard_sol_aigu">スタンダード (High-G)</string>
+    <string name="cat_sol_modal">Gモーダル</string>
+    <string name="cat_irlandais">アイリッシュ</string>
+    <string name="cat_orchestre">オーケストラ</string>
+    <string name="cat_grec_4_churs">ギリシャ式4コース</string>
+    <string name="cat_grec_3_churs">ギリシャ式3コース</string>
+    <string name="cat_arabe">アラブ式</string>
+    <string name="cat_renaissance_en_sol">ルネサンス (G)</string>
+    <string name="cat_basse">バス</string>
+    <string name="cat_venezuelien">ベネズエラ式</string>
+</resources>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
+<resources>
+    <string name="support_desc">Apoiar o ACCORDe (opcional)</string>
+    <string name="settings">Configurações</string>
+    <string name="mode_instrument">Instrumento</string>
+    <string name="mode_chromatic">Cromático</string>
+    <string name="footer" formatted="true">"%1$s4 = %2$.0f Hz  ·  TOLERÂNCIA ± %3$d ¢"</string>
+    <string name="mic_needed">É preciso acesso ao microfone\npara ouvir seu instrumento\n\ntoque para permitir</string>
+    <string name="err_mic_open">Não foi possível abrir o microfone</string>
+    <string name="err_mic_read">Leitura do microfone interrompida</string>
+    <string name="err_mic_unavailable">Microfone indisponível</string>
+    <string name="delete_q" formatted="true">Excluir “%s”?</string>
+    <string name="delete">Excluir</string>
+    <string name="create_tuning">"+  Criar uma afinação"</string>
+    <string name="long_press_delete">Toque e segure uma afinação personalizada para excluí-la.</string>
+    <string name="picker_title">Instrumento e afinação</string>
+    <string name="name_label">Nome</string>
+    <string name="name_hint">Minha afinação</string>
+    <string name="notes_label">Notas, da mais grave à mais aguda</string>
+    <string name="notes_help">Cifra ou notação latina: E2, F#3, Bb1, Sol2, Re#3…</string>
+    <string name="notes_bad">Nota ilegível: escreva a letra e depois a oitava, por exemplo E2 ou F#3.</string>
+    <string name="check_notes">Verifique as notas</string>
+    <string name="custom_default" formatted="true">Personalizada %s</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Salvar</string>
+    <string name="new_tuning">Nova afinação</string>
+    <string name="ref_label">Diapasão (Lá 4)</string>
+    <string name="ref_hint">Toque no valor para voltar a 440 Hz. Barroco: 415 Hz.</string>
+    <string name="notation">Notação</string>
+    <string name="notation_latin">Dó Ré Mi</string>
+    <string name="accidentals">Acidentes</string>
+    <string name="sharps">Sustenidos ♯</string>
+    <string name="flats">Bemóis ♭</string>
+    <string name="tolerance">Tolerância “afinado”</string>
+    <string name="about" formatted="true">ACCORDe %s · gratuito, sem anúncios nem rastreamento. O som do microfone é analisado no celular e nunca é gravado nem enviado.</string>
+    <string name="support_title">Apoiar o ACCORDe</string>
+    <string name="support_body">O app é e continuará totalmente gratuito, com todas as funções. Se ele te ajuda, você pode contribuir no Tipeee com o valor que quiser. É totalmente opcional.</string>
+    <string name="support_button">Contribuir no Tipeee</string>
+    <string name="thanks_title">Obrigado por usar o ACCORDe</string>
+    <string name="string_locked" formatted="true">CORDA %d · TRAVADA</string>
+    <string name="strings_auto">CORDAS · DETECÇÃO AUTO</string>
+    <string name="long_press_listen">SEGURAR: OUVIR</string>
+    <string name="play_note">Toque uma nota</string>
+    <string name="in_tune">"AFINADO  ✓"</string>
+    <string name="too_low">"MUITO BAIXO · APERTAR  ↑"</string>
+    <string name="too_high">"MUITO ALTO · AFROUXAR  ↓"</string>
+    <plurals name="strings_count">
+        <item quantity="one">%d CORDA</item>
+        <item quantity="other">%d CORDAS</item>
+    </plurals>
+    <plurals name="notes_preview">
+        <item quantity="one">%1$d corda: %2$s</item>
+        <item quantity="other">%1$d cordas: %2$s</item>
+    </plurals>
+    <string name="cat_guitare">Violão</string>
+    <string name="cat_guitare_7_cordes">Violão de 7 cordas</string>
+    <string name="cat_guitare_8_cordes">Guitarra de 8 cordas</string>
+    <string name="cat_guitare_12_cordes">Violão de 12 cordas</string>
+    <string name="cat_basse_4_cordes">Baixo de 4 cordas</string>
+    <string name="cat_basse_5_cordes">Baixo de 5 cordas</string>
+    <string name="cat_basse_6_cordes">Baixo de 6 cordas</string>
+    <string name="cat_ukulele">Ukulele</string>
+    <string name="cat_banjo_5_cordes">Banjo de 5 cordas</string>
+    <string name="cat_banjo_tenor">Banjo tenor</string>
+    <string name="cat_violon">Violino</string>
+    <string name="cat_alto">Viola</string>
+    <string name="cat_violoncelle">Violoncelo</string>
+    <string name="cat_contrebasse">Contrabaixo</string>
+    <string name="cat_viole_de_gambe">Viola da gamba</string>
+    <string name="cat_mandoline">Bandolim</string>
+    <string name="cat_mandole">Mandola</string>
+    <string name="cat_mandoloncelle">Mandocelo</string>
+    <string name="cat_bouzouki">Bouzouki</string>
+    <string name="cat_oud">Alaúde árabe</string>
+    <string name="cat_luth">Alaúde</string>
+    <string name="cat_charango">Charango</string>
+    <string name="cat_cavaquinho">Cavaquinho</string>
+    <string name="cat_cuatro">Cuatro</string>
+    <string name="cat_balalaika">Balalaica</string>
+    <string name="cat_erhu">Erhu</string>
+    <string name="cat_dobro">Dobro</string>
+    <string name="cat_lap_steel">Lap steel</string>
+    <string name="cat_mes_accordages">Minhas afinações</string>
+    <string name="cat_standard">Padrão</string>
+    <string name="cat_demi_ton_plus_bas">Meio tom abaixo</string>
+    <string name="cat_un_ton_plus_bas">Um tom abaixo</string>
+    <string name="cat_open_d_mineur">Open D menor</string>
+    <string name="cat_tout_en_quartes">Tudo em quartas</string>
+    <string name="cat_tenor">Tenor</string>
+    <string name="cat_sol_grave">Sol grave</string>
+    <string name="cat_en_re">Afinação em Ré</string>
+    <string name="cat_baryton">Barítono</string>
+    <string name="cat_standard_sol_aigu">Padrão (Sol agudo)</string>
+    <string name="cat_sol_modal">Sol modal</string>
+    <string name="cat_irlandais">Irlandês</string>
+    <string name="cat_orchestre">Orquestra</string>
+    <string name="cat_grec_4_churs">Grego 4 ordens</string>
+    <string name="cat_grec_3_churs">Grego 3 ordens</string>
+    <string name="cat_arabe">Árabe</string>
+    <string name="cat_renaissance_en_sol">Renascentista (Sol)</string>
+    <string name="cat_basse">Baixo</string>
+    <string name="cat_venezuelien">Venezuelano</string>
+</resources>

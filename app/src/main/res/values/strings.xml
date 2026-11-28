@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
+<resources>
+    <string name="support_desc">Support ACCORDe (optional)</string>
+    <string name="settings">Settings</string>
+    <string name="mode_instrument">Instrument</string>
+    <string name="mode_chromatic">Chromatic</string>
+    <string name="footer" formatted="true">"%1$s4 = %2$.0f Hz  ·  TOLERANCE ± %3$d ¢"</string>
+    <string name="mic_needed">Microphone access needed\nto hear your instrument\n\ntap to allow</string>
+    <string name="err_mic_open">Can\'t open the microphone</string>
+    <string name="err_mic_read">Microphone input interrupted</string>
+    <string name="err_mic_unavailable">Microphone unavailable</string>
+    <string name="delete_q" formatted="true">Delete “%s”?</string>
+    <string name="delete">Delete</string>
+    <string name="create_tuning">"+  Create a tuning"</string>
+    <string name="long_press_delete">Long-press a custom tuning to delete it.</string>
+    <string name="picker_title">Instrument &amp; tuning</string>
+    <string name="name_label">Name</string>
+    <string name="name_hint">My tuning</string>
+    <string name="notes_label">Notes, from lowest to highest</string>
+    <string name="notes_help">Letter or Do-Re-Mi names: E2, F#3, Bb1, Sol2, Re#3…</string>
+    <string name="notes_bad">Unreadable note: type the letter then the octave, e.g. E2 or F#3.</string>
+    <string name="check_notes">Check the notes</string>
+    <string name="custom_default" formatted="true">Custom %s</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="new_tuning">New tuning</string>
+    <string name="ref_label">Reference pitch (A4)</string>
+    <string name="ref_hint">Tap the value to reset to 440 Hz. Baroque: 415 Hz.</string>
+    <string name="notation">Notation</string>
+    <string name="notation_latin">Do Re Mi</string>
+    <string name="accidentals">Accidentals</string>
+    <string name="sharps">Sharps ♯</string>
+    <string name="flats">Flats ♭</string>
+    <string name="tolerance">“In tune” tolerance</string>
+    <string name="about" formatted="true">ACCORDe %s · free, no ads, no tracking. Microphone sound is analysed on the phone and is never recorded or sent.</string>
+    <string name="support_title">Support ACCORDe</string>
+    <string name="support_body">The app is and will stay completely free, every feature included. If it helps you, you can chip in on Tipeee, any amount you like. It\'s entirely optional.</string>
+    <string name="support_button">Chip in on Tipeee</string>
+    <string name="thanks_title">Thanks for using ACCORDe</string>
+    <string name="string_locked" formatted="true">STRING %d · LOCKED</string>
+    <string name="strings_auto">STRINGS · AUTO DETECT</string>
+    <string name="long_press_listen">LONG PRESS: LISTEN</string>
+    <string name="play_note">Play a note</string>
+    <string name="in_tune">"IN TUNE  ✓"</string>
+    <string name="too_low">"TOO LOW · TIGHTEN  ↑"</string>
+    <string name="too_high">"TOO HIGH · LOOSEN  ↓"</string>
+    <plurals name="strings_count">
+        <item quantity="one">%d STRING</item>
+        <item quantity="other">%d STRINGS</item>
+    </plurals>
+    <plurals name="notes_preview">
+        <item quantity="one">%1$d string: %2$s</item>
+        <item quantity="other">%1$d strings: %2$s</item>
+    </plurals>
+    <string name="cat_guitare">Guitar</string>
+    <string name="cat_guitare_7_cordes">7-string guitar</string>
+    <string name="cat_guitare_8_cordes">8-string guitar</string>
+    <string name="cat_guitare_12_cordes">12-string guitar</string>
+    <string name="cat_basse_4_cordes">4-string bass</string>
+    <string name="cat_basse_5_cordes">5-string bass</string>
+    <string name="cat_basse_6_cordes">6-string bass</string>
+    <string name="cat_ukulele">Ukulele</string>
+    <string name="cat_banjo_5_cordes">5-string banjo</string>
+    <string name="cat_banjo_tenor">Tenor banjo</string>
+    <string name="cat_violon">Violin</string>
+    <string name="cat_alto">Viola</string>
+    <string name="cat_violoncelle">Cello</string>
+    <string name="cat_contrebasse">Double bass</string>
+    <string name="cat_viole_de_gambe">Viola da gamba</string>
+    <string name="cat_mandoline">Mandolin</string>
+    <string name="cat_mandole">Mandola</string>
+    <string name="cat_mandoloncelle">Mandocello</string>
+    <string name="cat_bouzouki">Bouzouki</string>
+    <string name="cat_oud">Oud</string>
+    <string name="cat_luth">Lute</string>
+    <string name="cat_charango">Charango</string>
+    <string name="cat_cavaquinho">Cavaquinho</string>
+    <string name="cat_cuatro">Cuatro</string>
+    <string name="cat_balalaika">Balalaika</string>
+    <string name="cat_erhu">Erhu</string>
+    <string name="cat_dobro">Dobro</string>
+    <string name="cat_lap_steel">Lap steel</string>
+    <string name="cat_mes_accordages">My tunings</string>
+    <string name="cat_standard">Standard</string>
+    <string name="cat_demi_ton_plus_bas">Half step down</string>
+    <string name="cat_un_ton_plus_bas">Whole step down</string>
+    <string name="cat_open_d_mineur">Open D minor</string>
+    <string name="cat_tout_en_quartes">All fourths</string>
+    <string name="cat_tenor">Tenor</string>
+    <string name="cat_sol_grave">Low G</string>
+    <string name="cat_en_re">D tuning</string>
+    <string name="cat_baryton">Baritone</string>
+    <string name="cat_standard_sol_aigu">Standard (high G)</string>
+    <string name="cat_sol_modal">G modal</string>
+    <string name="cat_irlandais">Irish</string>
+    <string name="cat_orchestre">Orchestral</string>
+    <string name="cat_grec_4_churs">Greek 4-course</string>
+    <string name="cat_grec_3_churs">Greek 3-course</string>
+    <string name="cat_arabe">Arabic</string>
+    <string name="cat_renaissance_en_sol">Renaissance (G)</string>
+    <string name="cat_basse">Bass</string>
+    <string name="cat_venezuelien">Venezuelan</string>
+</resources>

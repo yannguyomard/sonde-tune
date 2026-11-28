@@ -99,17 +99,17 @@ final class Sheets {
         for (Map.Entry<String, List<Tunings.Tuning>> e : Tunings.all(prefs).entrySet()) {
             boolean custom = e.getKey().equals(Tunings.CUSTOM);
             if (e.getValue().isEmpty() && !custom) continue;
-            list.addView(Ui.label(a, e.getKey()), mw(list.getChildCount() == 0 ? 4 : 22));
+            list.addView(Ui.label(a, Tr.cat(a, e.getKey())), mw(list.getChildCount() == 0 ? 4 : 22));
             for (Tunings.Tuning t : e.getValue()) {
                 boolean sel = current != null && t.key().equals(current.key());
-                View row = row(a, t.name, Notes.list(t.midi), sel);
+                View row = row(a, Tr.cat(a, t.name), Notes.list(t.midi), sel);
                 row.setOnClickListener(v -> {
                     holder[0].dismiss();
                     onPick.accept(t);
                 });
                 if (t.custom) {
                     row.setOnLongClickListener(v -> {
-                        confirm(a, "Supprimer « " + t.name + " » ?", "Supprimer", () -> {
+                        confirm(a, a.getString(R.string.delete_q, t.name), a.getString(R.string.delete), () -> {
                             Tunings.deleteCustom(prefs, t.name);
                             holder[0].dismiss();
                             picker(a, prefs, current, onPick);
@@ -120,7 +120,7 @@ final class Sheets {
                 list.addView(row, mw(6));
             }
             if (custom) {
-                TextView add = Ui.text(a, "+  Créer un accordage", 14.5f, Ui.ACCENT, Ui.sansBold);
+                TextView add = Ui.text(a, a.getString(R.string.create_tuning), 14.5f, Ui.ACCENT, Ui.sansBold);
                 add.setPadding(Ui.dp(14), Ui.dp(14), Ui.dp(14), Ui.dp(14));
                 GradientDrawable dash = Ui.round(0, Ui.alpha(Ui.ACCENT, 0.45f), 12, 1);
                 dash.setStroke(Ui.dp(1), Ui.alpha(Ui.ACCENT, 0.45f), Ui.dpf(5), Ui.dpf(4));
@@ -131,12 +131,12 @@ final class Sheets {
                 });
                 list.addView(add, mw(8));
                 if (!e.getValue().isEmpty()) {
-                    TextView hint = Ui.text(a, "Appui long sur un accordage perso pour le supprimer.", 12, Ui.DIM, Ui.sans);
+                    TextView hint = Ui.text(a, a.getString(R.string.long_press_delete), 12, Ui.DIM, Ui.sans);
                     list.addView(hint, mw(8));
                 }
             }
         }
-        holder[0] = sheet(a, "Instrument & accordage", list, true);
+        holder[0] = sheet(a, a.getString(R.string.picker_title), list, true);
         holder[0].show();
     }
 
@@ -160,23 +160,23 @@ final class Sheets {
         LinearLayout box = new LinearLayout(a);
         box.setOrientation(LinearLayout.VERTICAL);
 
-        box.addView(Ui.label(a, "Nom"), mw(4));
-        EditText name = field(a, "Mon accordage", InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
+        box.addView(Ui.label(a, a.getString(R.string.name_label)), mw(4));
+        EditText name = field(a, a.getString(R.string.name_hint), InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);
         box.addView(name, mw(8));
 
-        box.addView(Ui.label(a, "Notes, de la plus grave à la plus aiguë"), mw(18));
+        box.addView(Ui.label(a, a.getString(R.string.notes_label)), mw(18));
         EditText notes = field(a, "D2 A2 D3 G3 A3 D4", InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS);
         notes.setTypeface(Ui.mono);
         box.addView(notes, mw(8));
 
-        TextView preview = Ui.text(a, "Notation anglaise ou latine : E2, F#3, Bb1, Sol2, Ré#3…", 12.5f, Ui.DIM, Ui.sans);
+        TextView preview = Ui.text(a, a.getString(R.string.notes_help), 12.5f, Ui.DIM, Ui.sans);
         preview.setLineSpacing(0, 1.25f);
         box.addView(preview, mw(10));
 
         LinearLayout buttons = new LinearLayout(a);
         buttons.setOrientation(LinearLayout.HORIZONTAL);
-        TextView cancel = Ui.button(a, "Annuler", false, 0);
-        TextView save = Ui.button(a, "Enregistrer", true, Ui.ACCENT);
+        TextView cancel = Ui.button(a, a.getString(R.string.cancel), false, 0);
+        TextView save = Ui.button(a, a.getString(R.string.save), true, Ui.ACCENT);
         LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
         buttons.addView(cancel, bl);
         LinearLayout.LayoutParams br = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
@@ -184,7 +184,7 @@ final class Sheets {
         buttons.addView(save, br);
         box.addView(buttons, mw(22));
 
-        Dialog d = sheet(a, "Nouvel accordage", box, false);
+        Dialog d = sheet(a, a.getString(R.string.new_tuning), box, false);
         TextWatcher w = new TextWatcher() {
             @Override public void beforeTextChanged(CharSequence s, int st, int c, int af) {}
             @Override public void onTextChanged(CharSequence s, int st, int b, int c) {}
@@ -194,16 +194,16 @@ final class Sheets {
                 String txt = notes.getText().toString().trim();
                 if (txt.isEmpty()) {
                     preview.setTextColor(Ui.DIM);
-                    preview.setText("Notation anglaise ou latine : E2, F#3, Bb1, Sol2, Ré#3…");
+                    preview.setText(R.string.notes_help);
                     return;
                 }
                 int[] m = Notes.parseList(txt);
                 if (m == null) {
                     preview.setTextColor(Ui.DANGER);
-                    preview.setText("Note illisible : écrivez la lettre puis l'octave, par exemple E2 ou F#3.");
+                    preview.setText(R.string.notes_bad);
                 } else {
                     preview.setTextColor(Ui.OK);
-                    preview.setText(m.length + (m.length > 1 ? " cordes : " : " corde : ") + Notes.list(m));
+                    preview.setText(a.getResources().getQuantityString(R.plurals.notes_preview, m.length, m.length, Notes.list(m)));
                 }
             }
         };
@@ -213,10 +213,10 @@ final class Sheets {
             int[] m = Notes.parseList(notes.getText().toString());
             String n = name.getText().toString().trim();
             if (m == null) {
-                Toast.makeText(a, "Vérifiez les notes", Toast.LENGTH_SHORT).show();
+                Toast.makeText(a, R.string.check_notes, Toast.LENGTH_SHORT).show();
                 return;
             }
-            if (n.isEmpty()) n = "Perso " + Notes.list(m);
+            if (n.isEmpty()) n = a.getString(R.string.custom_default, Notes.list(m));
             Tunings.saveCustom(prefs, n, m);
             d.dismiss();
             onPick.accept(Tunings.find(prefs, Tunings.CUSTOM + "|" + n.replace('|', '/')));
@@ -242,7 +242,7 @@ final class Sheets {
     static void confirm(Activity a, String question, String action, Runnable onYes) {
         LinearLayout box = new LinearLayout(a);
         box.setOrientation(LinearLayout.HORIZONTAL);
-        TextView no = Ui.button(a, "Annuler", false, 0);
+        TextView no = Ui.button(a, a.getString(R.string.cancel), false, 0);
         TextView yes = Ui.button(a, action, true, Ui.DANGER);
         box.addView(no, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
         LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1);
@@ -272,7 +272,7 @@ final class Sheets {
         box.setOrientation(LinearLayout.VERTICAL);
 
         // diapason
-        box.addView(Ui.label(a, "Diapason (La 4)"), mw(4));
+        box.addView(Ui.label(a, a.getString(R.string.ref_label)), mw(4));
         LinearLayout ref = new LinearLayout(a);
         ref.setOrientation(LinearLayout.HORIZONTAL);
         ref.setGravity(Gravity.CENTER_VERTICAL);
@@ -280,7 +280,7 @@ final class Sheets {
         TextView plus = Ui.button(a, "+", false, 0);
         TextView val = Ui.text(a, "", 22, Ui.TEXT, Ui.mono);
         val.setGravity(Gravity.CENTER);
-        Runnable show = () -> val.setText(String.format(Locale.FRENCH, "%.0f Hz", host.a4()));
+        Runnable show = () -> val.setText(String.format(Locale.getDefault(), "%.0f Hz", host.a4()));
         show.run();
         minus.setOnClickListener(v -> { host.setA4(Math.max(400, host.a4() - 1)); show.run(); });
         plus.setOnClickListener(v -> { host.setA4(Math.min(480, host.a4() + 1)); show.run(); });
@@ -289,18 +289,18 @@ final class Sheets {
         ref.addView(val, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
         ref.addView(plus, new LinearLayout.LayoutParams(Ui.dp(56), ViewGroup.LayoutParams.WRAP_CONTENT));
         box.addView(ref, mw(8));
-        TextView refHint = Ui.text(a, "Touchez la valeur pour revenir à 440 Hz. Baroque : 415 Hz.", 12, Ui.DIM, Ui.sans);
+        TextView refHint = Ui.text(a, a.getString(R.string.ref_hint), 12, Ui.DIM, Ui.sans);
         box.addView(refHint, mw(6));
 
-        box.addView(Ui.label(a, "Notation"), mw(20));
-        box.addView(Ui.seg(a, new String[]{"C D E", "Do Ré Mi"}, Notes.latin ? 1 : 0,
+        box.addView(Ui.label(a, a.getString(R.string.notation)), mw(20));
+        box.addView(Ui.seg(a, new String[]{"C D E", a.getString(R.string.notation_latin)}, Notes.latin ? 1 : 0,
                 i -> host.setNotation(i == 1, Notes.flats)), mw(8));
 
-        box.addView(Ui.label(a, "Altérations"), mw(20));
-        box.addView(Ui.seg(a, new String[]{"Dièses ♯", "Bémols ♭"}, Notes.flats ? 1 : 0,
+        box.addView(Ui.label(a, a.getString(R.string.accidentals)), mw(20));
+        box.addView(Ui.seg(a, new String[]{a.getString(R.string.sharps), a.getString(R.string.flats)}, Notes.flats ? 1 : 0,
                 i -> host.setNotation(Notes.latin, i == 1)), mw(8));
 
-        box.addView(Ui.label(a, "Tolérance « juste »"), mw(20));
+        box.addView(Ui.label(a, a.getString(R.string.tolerance)), mw(20));
         int[] tols = {1, 3, 5};
         int cur = host.tolerance() <= 1 ? 0 : (host.tolerance() <= 3 ? 1 : 2);
         box.addView(Ui.seg(a, new String[]{"± 1 ¢", "± 3 ¢", "± 5 ¢"}, cur,
@@ -308,11 +308,11 @@ final class Sheets {
 
         if (BuildConfig.SUPPORT_LINK) box.addView(supportCard(a), mw(24));
 
-        TextView about = Ui.text(a, "ACCORDe " + BuildConfig.VERSION_NAME + " · gratuit, sans publicité, sans pistage. Le son du micro est analysé sur le téléphone et n'est jamais enregistré ni envoyé.", 11.5f, Ui.DIM, Ui.sans);
+        TextView about = Ui.text(a, a.getString(R.string.about, BuildConfig.VERSION_NAME), 11.5f, Ui.DIM, Ui.sans);
         about.setLineSpacing(0, 1.3f);
         box.addView(about, mw(16));
 
-        sheet(a, "Réglages", box, false).show();
+        sheet(a, a.getString(R.string.settings), box, false).show();
     }
 
     // ------------------------------------------------------------------ soutien (facultatif)
@@ -326,17 +326,17 @@ final class Sheets {
         LinearLayout head = new LinearLayout(a);
         head.setGravity(Gravity.CENTER_VERTICAL);
         head.addView(new Glyphs.Icon(a, Glyphs.HEART, Ui.TIP, 20));
-        TextView t = Ui.text(a, "Soutenir ACCORDe", 15.5f, Ui.TEXT, Ui.sansBold);
+        TextView t = Ui.text(a, a.getString(R.string.support_title), 15.5f, Ui.TEXT, Ui.sansBold);
         LinearLayout.LayoutParams tp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
         tp.leftMargin = Ui.dp(8);
         head.addView(t, tp);
         card.addView(head);
 
-        TextView body = Ui.text(a, "L'appli est et restera totalement gratuite, toutes fonctions comprises. Si elle vous rend service, vous pouvez participer sur Tipeee, du montant de votre choix. C'est entièrement facultatif.", 13, Ui.MUTED, Ui.sans);
+        TextView body = Ui.text(a, a.getString(R.string.support_body), 13, Ui.MUTED, Ui.sans);
         body.setLineSpacing(0, 1.3f);
         card.addView(body, mw(10));
 
-        TextView btn = Ui.button(a, "Participer sur Tipeee", true, Ui.TIP);
+        TextView btn = Ui.button(a, a.getString(R.string.support_button), true, Ui.TIP);
         btn.setTextColor(0xFF2A0418);
         btn.setOnClickListener(v -> openTipeee(a));
         card.addView(btn, mw(14));
@@ -347,7 +347,7 @@ final class Sheets {
         LinearLayout box = new LinearLayout(a);
         box.setOrientation(LinearLayout.VERTICAL);
         box.addView(supportCard(a), mw());
-        sheet(a, "Merci d'utiliser ACCORDe", box, false).show();
+        sheet(a, a.getString(R.string.thanks_title), box, false).show();
     }
 
     static void openTipeee(Activity a) {

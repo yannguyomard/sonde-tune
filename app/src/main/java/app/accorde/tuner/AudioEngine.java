@@ -14,7 +14,7 @@ final class AudioEngine implements Runnable {
         /** Appelé sur le fil audio. hz &lt;= 0 : pas de hauteur. */
         void onPitch(float hz, float clarity, float rms);
 
-        void onError(String message);
+        void onError(int messageRes);
     }
 
     private static final int WINDOW = 4096;
@@ -78,7 +78,7 @@ final class AudioEngine implements Runnable {
         if (rec == null) rec = open(44100);
         if (rec == null) {
             running = false;
-            listener.onError("Impossible d'ouvrir le micro");
+            listener.onError(R.string.err_mic_open);
             return;
         }
         PitchDetector det = new PitchDetector(rec.getSampleRate(), WINDOW);
@@ -92,7 +92,7 @@ final class AudioEngine implements Runnable {
                 int r = rec.read(hop, 0, HOP, AudioRecord.READ_BLOCKING);
                 if (r <= 0) {
                     if (r < 0) {
-                        listener.onError("Lecture du micro interrompue");
+                        listener.onError(R.string.err_mic_read);
                         break;
                     }
                     continue;
@@ -106,7 +106,7 @@ final class AudioEngine implements Runnable {
                 listener.onPitch(hz, det.clarity, det.rms);
             }
         } catch (Exception e) {
-            listener.onError("Micro indisponible");
+            listener.onError(R.string.err_mic_unavailable);
         } finally {
             try {
                 rec.stop();

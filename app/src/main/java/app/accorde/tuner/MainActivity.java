@@ -61,7 +61,9 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
         a4 = prefs.getFloat("a4", 440f);
         tolerance = prefs.getInt("tol", 3);
         mode = prefs.getInt("mode", 0);
-        Notes.latin = prefs.getBoolean("latin", false);
+        String lang = Locale.getDefault().getLanguage();
+        Notes.localize(lang);
+        Notes.latin = prefs.getBoolean("latin", Notes.latinByDefault(lang));
         Notes.flats = prefs.getBoolean("flats", false);
         tuning = Tunings.find(prefs, prefs.getString("tuning", ""));
         if (tuning == null) tuning = Tunings.fallback(prefs);
@@ -93,16 +95,16 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
         top.addView(new View(this), new LinearLayout.LayoutParams(0, 1, 1));
         if (BuildConfig.SUPPORT_LINK) {   // absent de la version Play Store (règles de paiement Google)
             Glyphs.Icon heart = new Glyphs.Icon(this, Glyphs.HEART, Ui.TIP, 22);
-            iconButton(heart, "Soutenir ACCORDe (facultatif)", v -> Sheets.support(this));
+            iconButton(heart, getString(R.string.support_desc), v -> Sheets.support(this));
             top.addView(heart);
         }
         Glyphs.Icon gear = new Glyphs.Icon(this, Glyphs.SLIDERS, Ui.MUTED, 22);
-        iconButton(gear, "Réglages", v -> Sheets.settings(this, this));
+        iconButton(gear, getString(R.string.settings), v -> Sheets.settings(this, this));
         top.addView(gear);
         col.addView(top, new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
 
         // mode
-        LinearLayout seg = Ui.seg(this, new String[]{"Instrument", "Chromatique"}, mode, i -> {
+        LinearLayout seg = Ui.seg(this, new String[]{getString(R.string.mode_instrument), getString(R.string.mode_chromatic)}, mode, i -> {
             mode = i;
             prefs.edit().putInt("mode", i).apply();
             applyMode();
@@ -196,8 +198,9 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
     private void applyTuning(Tunings.Tuning t, boolean save) {
         tuning = t;
         if (save) prefs.edit().putString("tuning", t.key()).apply();
-        pillInstrument.setText(t.instrument.toUpperCase(Locale.FRENCH) + " · " + t.midi.length + (t.midi.length > 1 ? " CORDES" : " CORDE"));
-        pillTuning.setText(t.name);
+        pillInstrument.setText(Tr.cat(this, t.instrument).toUpperCase(Locale.getDefault()) + " · "
+                + getResources().getQuantityString(R.plurals.strings_count, t.midi.length, t.midi.length));
+        pillTuning.setText(Tr.cat(this, t.name));
         strings.setStrings(t.midi);
         resetReading();
     }
@@ -211,8 +214,7 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
     }
 
     private void updateFooter() {
-        footer.setText(String.format(Locale.FRENCH, "%s4 = %.0f Hz  ·  TOLÉRANCE ± %d ¢",
-                Notes.latin ? "LA" : "A", a4, tolerance));
+        footer.setText(getString(R.string.footer, Notes.name(69).toUpperCase(Locale.getDefault()), a4, tolerance));
     }
 
     private void resetReading() {
@@ -253,7 +255,7 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
             tuner.setMessage(null);
             startEngine();
         } else {
-            tuner.setMessage("Accès au micro nécessaire\npour entendre votre instrument\n\ntouchez pour autoriser");
+            tuner.setMessage(getString(R.string.mic_needed));
             if (!askedOnce) askMic(false);
         }
     }
@@ -289,9 +291,9 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
     }
 
     @Override
-    public void onError(String message) {
+    public void onError(int messageRes) {
         ui.post(() -> {
-            tuner.setMessage(message);
+            tuner.setMessage(getString(messageRes));
             engine = null;
         });
     }

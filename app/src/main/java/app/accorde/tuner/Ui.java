@@ -113,7 +113,7 @@ final class Ui {
 
     /** Petit titre de section en chasse fixe, capitales espacées. */
     static TextView label(Context c, String s) {
-        TextView t = text(c, s.toUpperCase(java.util.Locale.FRENCH), 10.5f, DIM, mono);
+        TextView t = text(c, s.toUpperCase(java.util.Locale.getDefault()), 10.5f, DIM, mono);
         t.setLetterSpacing(0.14f);
         return t;
     }

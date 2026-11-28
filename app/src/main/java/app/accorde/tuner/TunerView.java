@@ -58,8 +58,14 @@ final class TunerView extends View {
     private RadialGradient sweepFade;
     private float cx, cy, radius;
 
+    private final String txtPlay, txtInTune, txtLow, txtHigh;
+
     TunerView(Context c) {
         super(c);
+        txtPlay = c.getString(R.string.play_note);
+        txtInTune = c.getString(R.string.in_tune);
+        txtLow = c.getString(R.string.too_low);
+        txtHigh = c.getString(R.string.too_high);
         hair.setStyle(Paint.Style.STROKE);
         hair.setStrokeWidth(Ui.dpf(1));
         hair.setColor(Ui.HAIR);
@@ -309,7 +315,7 @@ final class TunerView extends View {
             c.drawText("–", cx, cy + radius * 0.17f, big);
             mono.setColor(Ui.DIM);
             mono.setTextSize(Ui.sp(12));
-            c.drawText("Jouez une note", cx, cy + radius * 0.48f, mono);
+            c.drawText(txtPlay, cx, cy + radius * 0.48f, mono);
             return;
         }
 
@@ -336,19 +342,19 @@ final class TunerView extends View {
         // écart en cents
         mono.setTextSize(Ui.sp(17));
         mono.setColor(Ui.alpha(tint, presence));
-        c.drawText(String.format(Locale.FRENCH, "%+.1f ¢", shownCents), cx, cy + radius * 0.47f, mono);
+        c.drawText(String.format(Locale.getDefault(), "%+.1f ¢", shownCents), cx, cy + radius * 0.47f, mono);
 
         // fréquences
         mono.setTextSize(Ui.sp(11.5f));
         mono.setColor(Ui.alpha(Ui.MUTED, presence));
-        c.drawText(String.format(Locale.FRENCH, "%.2f Hz  →  %.2f Hz", hz, targetHz), cx, cy + radius * 0.64f, mono);
+        c.drawText(String.format(Locale.getDefault(), "%.2f Hz  →  %.2f Hz", hz, targetHz), cx, cy + radius * 0.64f, mono);
 
         // conseil
         String hint;
         float a = Math.abs(shownCents);
-        if (inTune || a <= tolerance) hint = "JUSTE  ✓";
-        else if (shownCents < 0) hint = "TROP BAS · TENDRE  ↑";
-        else hint = "TROP HAUT · DÉTENDRE  ↓";
+        if (inTune || a <= tolerance) hint = txtInTune;
+        else if (shownCents < 0) hint = txtLow;
+        else hint = txtHigh;
         mono.setTextSize(Ui.sp(11));
         mono.setLetterSpacing(0.12f);
         mono.setColor(Ui.alpha(tint, presence * 0.95f));

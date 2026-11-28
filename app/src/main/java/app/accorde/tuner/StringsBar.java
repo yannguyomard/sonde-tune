@@ -36,8 +36,12 @@ final class StringsBar extends View {
 
     private static final float CAPTION = 24, CHIP_H = 58, GAP = 7;
 
+    private final String txtAuto, txtListen;
+
     StringsBar(Context c) {
         super(c);
+        txtAuto = c.getString(R.string.strings_auto);
+        txtListen = c.getString(R.string.long_press_listen);
         stroke.setStyle(Paint.Style.STROKE);
         name.setTypeface(Ui.sansBold);
         name.setTextAlign(Paint.Align.CENTER);
@@ -163,11 +167,14 @@ final class StringsBar extends View {
         float top = getPaddingTop() + Ui.sp(10);
         cap.setTextAlign(Paint.Align.LEFT);
         cap.setColor(locked >= 0 ? Ui.ACCENT : Ui.DIM);
-        String state = locked >= 0 ? "CORDE " + (midi.length - locked) + " · VERROUILLÉE" : "CORDES · DÉTECTION AUTO";
+        String state = locked >= 0 ? getContext().getString(R.string.string_locked, midi.length - locked) : txtAuto;
         c.drawText(state, getPaddingLeft() + Ui.dpf(2), top, cap);
         cap.setTextAlign(Paint.Align.RIGHT);
         cap.setColor(Ui.DIM);
-        c.drawText("APPUI LONG : ÉCOUTER", getWidth() - getPaddingRight() - Ui.dpf(2), top, cap);
+        // rappel « appui long » masqué s'il chevauche l'état (langues aux mots longs)
+        float right = getWidth() - getPaddingRight() - Ui.dpf(2);
+        if (getPaddingLeft() + Ui.dpf(2) + cap.measureText(state) + Ui.dpf(12) + cap.measureText(txtListen) <= right)
+            c.drawText(txtListen, right, top, cap);
 
         float rad = Ui.dpf(12);
         for (int i = 0; i < midi.length; i++) {

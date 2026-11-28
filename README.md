@@ -14,6 +14,9 @@ sans publicité ni pistage ; participation facultative sur Tipeee.
 - Diapason réglable (400–480 Hz), notation C D E ou Do Ré Mi, dièses ou bémols, tolérance ± 1/3/5 cents.
 - Retour haptique et onde verte quand la corde est juste ; les cordes accordées sont marquées.
 - Aucune permission réseau : le son du micro reste sur le téléphone.
+- 8 langues : anglais (par défaut), français, espagnol, allemand, italien, portugais, russe, japonais.
+  Les textes viennent de `i18n/gen.py`, qui génère `res/values-*/strings.xml` et `Tr.java` :
+  modifier le script puis le relancer (`python i18n/gen.py .`).
 
 ## Tipeee
 
