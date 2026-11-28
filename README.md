@@ -55,6 +55,6 @@ décrite par `keystore/keystore.properties` (mots de passe compris). Ce dossier 
 
 Textes de la fiche, questionnaires et visuels : [`store/`](store/fiche-play-store.md).
 Politique de confidentialité : [`docs/index.html`](docs/index.html), publiée sur
-https://ianneobot-cyber.github.io/accorde/.
+https://yannguyomard.github.io/accorde/.
 
 Polices : Space Grotesk et JetBrains Mono (licence OFL), converties depuis SONDe.

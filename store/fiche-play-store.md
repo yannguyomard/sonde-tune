@@ -60,8 +60,8 @@ Le son du micro est analysé sur votre téléphone, puis oublié. Il n'est jamai
 - **Type** : Application, gratuite
 - **Tags** : Accordeur, Musique
 - **Adresse e-mail de contact** : obligatoire et publique dans la fiche ; mets l'adresse que tu veux voir affichée.
-- **Site web** : https://github.com/ianneobot-cyber/accorde
-- **Règles de confidentialité** : https://ianneobot-cyber.github.io/accorde/
+- **Site web** : https://github.com/yannguyomard/accorde
+- **Règles de confidentialité** : https://yannguyomard.github.io/accorde/
 
 ## Contenu de l'application (questionnaires de la Console)
 
