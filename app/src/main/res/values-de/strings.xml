@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
 <resources>
-    <string name="support_desc">ACCORDe unterstützen (freiwillig)</string>
+    <string name="support_desc">SONDe Tune unterstützen (freiwillig)</string>
     <string name="settings">Einstellungen</string>
     <string name="mode_instrument">Instrument</string>
     <string name="mode_chromatic">Chromatisch</string>
@@ -33,11 +33,15 @@
     <string name="sharps">Kreuze ♯</string>
     <string name="flats">Bs ♭</string>
     <string name="tolerance">Toleranz „gestimmt“</string>
-    <string name="about" formatted="true">ACCORDe %s · kostenlos, ohne Werbung, ohne Tracking. Der Mikrofonton wird auf dem Telefon analysiert und nie gespeichert oder gesendet.</string>
-    <string name="support_title">ACCORDe unterstützen</string>
+    <string name="about" formatted="true">SONDe Tune %s · kostenlos, ohne Werbung, ohne Tracking. Der Mikrofonton wird auf dem Telefon analysiert und nie gespeichert oder gesendet.</string>
+    <string name="support_title">SONDe Tune unterstützen</string>
     <string name="support_body">Die App ist und bleibt komplett kostenlos, mit allen Funktionen. Wenn sie dir hilft, kannst du auf Tipeee einen Betrag deiner Wahl beisteuern. Ganz freiwillig.</string>
     <string name="support_button">Auf Tipeee beitragen</string>
-    <string name="thanks_title">Danke, dass du ACCORDe nutzt</string>
+    <string name="thanks_title">Danke, dass du SONDe Tune nutzt</string>
+    <string name="web_desc">Website von SONDe Tune</string>
+    <string name="web_title">SONDe Tune im Web</string>
+    <string name="web_body">Neuigkeiten, Direkt-Download und Quellcode auf der Projektseite.</string>
+    <string name="web_button">Website besuchen</string>
     <string name="string_locked" formatted="true">SAITE %d · FIXIERT</string>
     <string name="strings_auto">SAITEN · AUTO-ERKENNUNG</string>
     <string name="long_press_listen">LANG DRÜCKEN: HÖREN</string>

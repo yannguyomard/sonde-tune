@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
 <resources>
-    <string name="support_desc">Поддержать ACCORDe (по желанию)</string>
+    <string name="support_desc">Поддержать SONDe Tune (по желанию)</string>
     <string name="settings">Настройки</string>
     <string name="mode_instrument">Инструмент</string>
     <string name="mode_chromatic">Хроматический</string>
@@ -33,11 +33,15 @@
     <string name="sharps">Диезы ♯</string>
     <string name="flats">Бемоли ♭</string>
     <string name="tolerance">Допуск «настроено»</string>
-    <string name="about" formatted="true">ACCORDe %s · бесплатно, без рекламы и слежки. Звук микрофона анализируется на телефоне и никогда не записывается и не отправляется.</string>
-    <string name="support_title">Поддержать ACCORDe</string>
+    <string name="about" formatted="true">SONDe Tune %s · бесплатно, без рекламы и слежки. Звук микрофона анализируется на телефоне и никогда не записывается и не отправляется.</string>
+    <string name="support_title">Поддержать SONDe Tune</string>
     <string name="support_body">Приложение бесплатно и останется таким, со всеми функциями. Если оно вам полезно, можно поддержать автора на Tipeee любой суммой. Это совершенно необязательно.</string>
     <string name="support_button">Поддержать на Tipeee</string>
-    <string name="thanks_title">Спасибо, что пользуетесь ACCORDe</string>
+    <string name="thanks_title">Спасибо, что пользуетесь SONDe Tune</string>
+    <string name="web_desc">Сайт SONDe Tune</string>
+    <string name="web_title">SONDe Tune в интернете</string>
+    <string name="web_body">Новости, прямая загрузка и исходный код на сайте проекта.</string>
+    <string name="web_button">Открыть сайт</string>
     <string name="string_locked" formatted="true">СТРУНА %d · ЗАКРЕПЛЕНА</string>
     <string name="strings_auto">СТРУНЫ · АВТООПРЕДЕЛЕНИЕ</string>
     <string name="long_press_listen">УДЕРЖАТЬ: ПРОСЛУШАТЬ</string>

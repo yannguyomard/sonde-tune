@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 import android.app.Activity;
 import android.app.Dialog;
@@ -306,7 +306,7 @@ final class Sheets {
         box.addView(Ui.seg(a, new String[]{"± 1 ¢", "± 3 ¢", "± 5 ¢"}, cur,
                 i -> host.setTolerance(tols[i])), mw(8));
 
-        if (BuildConfig.SUPPORT_LINK) box.addView(supportCard(a), mw(24));
+        box.addView(BuildConfig.SUPPORT_LINK ? supportCard(a) : webCard(a), mw(24));
 
         TextView about = Ui.text(a, a.getString(R.string.about, BuildConfig.VERSION_NAME), 11.5f, Ui.DIM, Ui.sans);
         about.setLineSpacing(0, 1.3f);
@@ -346,15 +346,45 @@ final class Sheets {
     static void support(Activity a) {
         LinearLayout box = new LinearLayout(a);
         box.setOrientation(LinearLayout.VERTICAL);
-        box.addView(supportCard(a), mw());
+        box.addView(BuildConfig.SUPPORT_LINK ? supportCard(a) : webCard(a), mw());
         sheet(a, a.getString(R.string.thanks_title), box, false).show();
     }
 
+    /** Version Play Store : renvoi neutre vers le site du projet, sans mention d'argent. */
+    static View webCard(Activity a) {
+        LinearLayout card = new LinearLayout(a);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setPadding(Ui.dp(16), Ui.dp(16), Ui.dp(16), Ui.dp(16));
+        card.setBackground(Ui.round(Ui.alpha(Ui.ACCENT, 0.05f), Ui.alpha(Ui.ACCENT, 0.32f), 16, 1));
+
+        LinearLayout head = new LinearLayout(a);
+        head.setGravity(Gravity.CENTER_VERTICAL);
+        head.addView(new Glyphs.Icon(a, Glyphs.GLOBE, Ui.ACCENT, 20));
+        TextView t = Ui.text(a, a.getString(R.string.web_title), 15.5f, Ui.TEXT, Ui.sansBold);
+        LinearLayout.LayoutParams tp = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT);
+        tp.leftMargin = Ui.dp(8);
+        head.addView(t, tp);
+        card.addView(head);
+
+        TextView body = Ui.text(a, a.getString(R.string.web_body), 13, Ui.MUTED, Ui.sans);
+        body.setLineSpacing(0, 1.3f);
+        card.addView(body, mw(10));
+
+        TextView btn = Ui.button(a, a.getString(R.string.web_button), true, Ui.ACCENT);
+        btn.setOnClickListener(v -> openUrl(a, Ui.SITE_URL));
+        card.addView(btn, mw(14));
+        return card;
+    }
+
     static void openTipeee(Activity a) {
+        openUrl(a, Ui.TIPEEE_URL);
+    }
+
+    static void openUrl(Activity a, String url) {
         try {
-            a.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(Ui.TIPEEE_URL)));
+            a.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
         } catch (Exception e) {
-            Toast.makeText(a, Ui.TIPEEE_URL, Toast.LENGTH_LONG).show();
+            Toast.makeText(a, url, Toast.LENGTH_LONG).show();
         }
     }
 }

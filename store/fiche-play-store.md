@@ -1,4 +1,4 @@
-# Fiche Google Play : ACCORDe
+# Fiche Google Play : SONDe Tune
 
 Tout ce qu'il faut coller dans la Play Console. Les limites de caractères sont celles de Google.
 
@@ -17,7 +17,7 @@ Les visuels se régénèrent avec `python store/generer-visuels.py <dossier du p
 
 **Nom de l'application** (30 max)
 ```
-ACCORDe – Accordeur
+SONDe Tune – Accordeur
 ```
 
 **Description courte** (80 max)
@@ -27,7 +27,7 @@ Accordeur gratuit et précis : guitare, basse, ukulélé, violon, 67 accordages
 
 **Description complète** (4000 max)
 ```
-ACCORDe est un accordeur précis, élégant et entièrement gratuit. Pas de publicité, pas d'abonnement, pas de fonction payante, et aucune connexion à Internet.
+SONDe Tune est un accordeur précis, élégant et entièrement gratuit. Pas de publicité, pas d'abonnement, pas de fonction payante, et aucune connexion à Internet.
 
 PRÉCIS AU CENT
 Un algorithme de détection de hauteur de niveau professionnel (méthode de McLeod) suit votre note en temps réel avec une précision inférieure au cent, du si grave de la basse 5 cordes jusqu'aux notes les plus aiguës du violon.
@@ -60,8 +60,8 @@ Le son du micro est analysé sur votre téléphone, puis oublié. Il n'est jamai
 - **Type** : Application, gratuite
 - **Tags** : Accordeur, Musique
 - **Adresse e-mail de contact** : obligatoire et publique dans la fiche ; mets l'adresse que tu veux voir affichée.
-- **Site web** : https://github.com/yannguyomard/accorde
-- **Règles de confidentialité** : https://yannguyomard.github.io/accorde/
+- **Site web** : https://yannguyomard.github.io/sonde-tune/
+- **Règles de confidentialité** : https://yannguyomard.github.io/sonde-tune/confidentialite.html
 
 ## Contenu de l'application (questionnaires de la Console)
 
@@ -87,5 +87,5 @@ Le son du micro est analysé sur votre téléphone, puis oublié. Il n'est jamai
 
 - **Signature** : active la *signature d'application par Google Play* (proposée par défaut). Le fichier `keystore/accorde-upload.jks` sert alors de **clé d'importation**. Sauvegarde-le avec `keystore/keystore.properties` en lieu sûr (clé USB, gestionnaire de mots de passe) : sans eux, tu ne pourras plus envoyer de mise à jour sans passer par une réinitialisation auprès de Google.
 - **Nouveau compte personnel** : Google impose un test fermé avec au moins 12 testeurs pendant 14 jours avant de pouvoir publier en production.
-- **Pas de lien Tipeee** dans la version Play (règles de paiement Google). L'APK « direct » le garde.
+- **Pas de lien Tipeee** dans la version Play (règles de paiement Google). Elle a seulement un globe « SONDe Tune sur le web » vers le site du projet, qui présente Tipeee. Si Google refuse quand même ce lien, il suffit de le retirer de la variante `play`. L'APK « direct » garde Tipeee.
 - **Mises à jour** : augmenter `versionCode` dans `app/build.gradle` à chaque envoi.

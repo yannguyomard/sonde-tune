@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 import java.util.Locale;
 import java.util.regex.Matcher;

@@ -42,8 +42,11 @@ for r in (0.20,0.32,0.44):   # anneaux sonar
     R=H*r; d.ellipse([W*0.22-R,H*0.5-R,W*0.22+R,H*0.5+R], outline=(26,31,40,255), width=SS*2)
 logo(d, W*0.22, H*0.5, H*0.0105, SS)
 f=ImageFont.truetype(f'{root}/app/src/main/assets/fonts/SpaceGrotesk.ttf', 112*SS); f.set_variation_by_axes([600])
-x=W*0.43; d.text((x,H*0.28),"ACCORD",font=f,fill=TXT); tw=d.textlength("ACCORD",font=f)
-d.text((x+tw,H*0.28),"e",font=f,fill=ACC)
+f=ImageFont.truetype(f'{root}/app/src/main/assets/fonts/SpaceGrotesk.ttf', 86*SS); f.set_variation_by_axes([600])
+x=W*0.43; y0=H*0.30
+d.text((x,y0),"SOND",font=f,fill=TXT); tw=d.textlength("SOND",font=f)
+d.text((x+tw,y0),"e",font=f,fill=ACC); tw+=d.textlength("e",font=f)
+d.text((x+tw,y0)," Tune",font=f,fill=TXT)
 m=ImageFont.truetype(f'{root}/app/src/main/assets/fonts/SpaceGrotesk.ttf', 34*SS); m.set_variation_by_axes([450])
 d.text((x+4*SS,H*0.58),"Accordeur gratuit, précis au cent",font=m,fill=TXT)
 k=ImageFont.truetype(f'{root}/app/src/main/assets/fonts/JetBrainsMono.ttf', 22*SS); k.set_variation_by_axes([420])

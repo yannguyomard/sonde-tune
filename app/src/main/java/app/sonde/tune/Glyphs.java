@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 import android.content.Context;
 import android.graphics.Canvas;
@@ -8,7 +8,7 @@ import android.graphics.RectF;
 import android.os.SystemClock;
 import android.view.View;
 
-/** Le logo animé (« ACCORDe ») et les icônes au trait, dessinés comme les SVG de SONDe (grille 24 ou 28). */
+/** Le logo animé (« SONDe Tune », même graphie que « SONDe Share ») et les icônes au trait, dessinés comme les SVG de SONDe (grille 24 ou 28). */
 final class Glyphs {
     private Glyphs() {}
 
@@ -40,7 +40,7 @@ final class Glyphs {
 
         @Override
         protected void onMeasure(int w, int h) {
-            float tw = txt.measureText("ACCORD") + txt.measureText("e");
+            float tw = txt.measureText("SOND") + txt.measureText("e") + txt.measureText(" Tune");
             setMeasuredDimension((int) (Ui.dpf(28 + 10) + tw + Ui.dpf(4)), Ui.dp(32));
         }
 
@@ -77,13 +77,17 @@ final class Glyphs {
             float x = Ui.dpf(28 + 10);
             float y = getHeight() / 2f - (txt.descent() + txt.ascent()) / 2f;
             txt.setColor(Ui.TEXT);
-            c.drawText("ACCORD", x, y, txt);
+            c.drawText("SOND", x, y, txt);
+            x += txt.measureText("SOND");
             txt.setColor(Ui.ACCENT);
-            c.drawText("e", x + txt.measureText("ACCORD"), y, txt);
+            c.drawText("e", x, y, txt);
+            x += txt.measureText("e");
+            txt.setColor(Ui.TEXT);
+            c.drawText(" Tune", x, y, txt);
         }
     }
 
-    static final int HEART = 0, SLIDERS = 1, CHEVRON = 2;
+    static final int HEART = 0, SLIDERS = 1, CHEVRON = 2, GLOBE = 3;
 
     static final class Icon extends View {
         private final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
@@ -122,6 +126,11 @@ final class Glyphs {
                     path.moveTo(4, 18); path.lineTo(11, 18);
                     path.addCircle(17, 6, 2, Path.Direction.CW);
                     path.addCircle(14, 18, 2, Path.Direction.CW);
+                    break;
+                case GLOBE:
+                    path.addCircle(12, 12, 8, Path.Direction.CW);
+                    path.addOval(new RectF(8.2f, 4, 15.8f, 20), Path.Direction.CW);
+                    path.moveTo(4, 12); path.lineTo(20, 12);
                     break;
                 default:
                     path.moveTo(7, 10); path.lineTo(12, 15); path.lineTo(17, 10);

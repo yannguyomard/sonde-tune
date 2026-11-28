@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
 <resources>
-    <string name="support_desc">ACCORDeを応援(任意)</string>
+    <string name="support_desc">SONDe Tuneを応援(任意)</string>
     <string name="settings">設定</string>
     <string name="mode_instrument">楽器</string>
     <string name="mode_chromatic">クロマチック</string>
@@ -33,11 +33,15 @@
     <string name="sharps">シャープ ♯</string>
     <string name="flats">フラット ♭</string>
     <string name="tolerance">「合っている」許容範囲</string>
-    <string name="about" formatted="true">ACCORDe %s · 無料・広告なし・トラッキングなし。マイクの音は端末内で解析され、録音や送信は一切されません。</string>
-    <string name="support_title">ACCORDeを応援</string>
+    <string name="about" formatted="true">SONDe Tune %s · 無料・広告なし・トラッキングなし。マイクの音は端末内で解析され、録音や送信は一切されません。</string>
+    <string name="support_title">SONDe Tuneを応援</string>
     <string name="support_body">このアプリはすべての機能を含めて、これからもずっと無料です。役に立ったら、Tipeeeで好きな金額を応援できます。まったくの任意です。</string>
     <string name="support_button">Tipeeeで応援する</string>
-    <string name="thanks_title">ACCORDeをご利用いただきありがとうございます</string>
+    <string name="thanks_title">SONDe Tuneをご利用いただきありがとうございます</string>
+    <string name="web_desc">SONDe Tune のサイト</string>
+    <string name="web_title">Web版 SONDe Tune</string>
+    <string name="web_body">最新情報、直接ダウンロード、ソースコードはプロジェクトのサイトで。</string>
+    <string name="web_button">サイトを見る</string>
     <string name="string_locked" formatted="true">%d弦 · 固定中</string>
     <string name="strings_auto">弦 · 自動検出</string>
     <string name="long_press_listen">長押し: 試聴</string>

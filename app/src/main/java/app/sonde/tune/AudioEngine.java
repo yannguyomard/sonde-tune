@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 import android.annotation.SuppressLint;
 import android.content.Context;
@@ -33,7 +33,7 @@ final class AudioEngine implements Runnable {
     void start() {
         if (running) return;
         running = true;
-        thread = new Thread(this, "accorde-audio");
+        thread = new Thread(this, "sonde-tune-audio");
         thread.start();
     }
 

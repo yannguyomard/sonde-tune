@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 import android.Manifest;
 import android.app.Activity;
@@ -57,7 +57,7 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         Ui.init(this);
-        prefs = getSharedPreferences("accorde", MODE_PRIVATE);
+        prefs = getSharedPreferences("sonde_tune", MODE_PRIVATE);
         a4 = prefs.getFloat("a4", 440f);
         tolerance = prefs.getInt("tol", 3);
         mode = prefs.getInt("mode", 0);
@@ -93,11 +93,12 @@ public final class MainActivity extends Activity implements AudioEngine.Listener
         brand = new Glyphs.Brand(this);
         top.addView(brand);
         top.addView(new View(this), new LinearLayout.LayoutParams(0, 1, 1));
-        if (BuildConfig.SUPPORT_LINK) {   // absent de la version Play Store (règles de paiement Google)
-            Glyphs.Icon heart = new Glyphs.Icon(this, Glyphs.HEART, Ui.TIP, 22);
-            iconButton(heart, getString(R.string.support_desc), v -> Sheets.support(this));
-            top.addView(heart);
-        }
+        // version Play Store : pas de lien de paiement (règles Google), seulement un globe vers le site du projet
+        Glyphs.Icon heart = BuildConfig.SUPPORT_LINK
+                ? new Glyphs.Icon(this, Glyphs.HEART, Ui.TIP, 22)
+                : new Glyphs.Icon(this, Glyphs.GLOBE, Ui.MUTED, 22);
+        iconButton(heart, getString(BuildConfig.SUPPORT_LINK ? R.string.support_desc : R.string.web_desc), v -> Sheets.support(this));
+        top.addView(heart);
         Glyphs.Icon gear = new Glyphs.Icon(this, Glyphs.SLIDERS, Ui.MUTED, 22);
         iconButton(gear, getString(R.string.settings), v -> Sheets.settings(this, this));
         top.addView(gear);

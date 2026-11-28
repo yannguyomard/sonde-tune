@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
 <resources>
-    <string name="support_desc">Support ACCORDe (optional)</string>
+    <string name="support_desc">Support SONDe Tune (optional)</string>
     <string name="settings">Settings</string>
     <string name="mode_instrument">Instrument</string>
     <string name="mode_chromatic">Chromatic</string>
@@ -33,11 +33,15 @@
     <string name="sharps">Sharps ♯</string>
     <string name="flats">Flats ♭</string>
     <string name="tolerance">“In tune” tolerance</string>
-    <string name="about" formatted="true">ACCORDe %s · free, no ads, no tracking. Microphone sound is analysed on the phone and is never recorded or sent.</string>
-    <string name="support_title">Support ACCORDe</string>
+    <string name="about" formatted="true">SONDe Tune %s · free, no ads, no tracking. Microphone sound is analysed on the phone and is never recorded or sent.</string>
+    <string name="support_title">Support SONDe Tune</string>
     <string name="support_body">The app is and will stay completely free, every feature included. If it helps you, you can chip in on Tipeee, any amount you like. It\'s entirely optional.</string>
     <string name="support_button">Chip in on Tipeee</string>
-    <string name="thanks_title">Thanks for using ACCORDe</string>
+    <string name="thanks_title">Thanks for using SONDe Tune</string>
+    <string name="web_desc">SONDe Tune website</string>
+    <string name="web_title">SONDe Tune on the web</string>
+    <string name="web_body">News, direct download and source code on the project\'s website.</string>
+    <string name="web_button">Visit the website</string>
     <string name="string_locked" formatted="true">STRING %d · LOCKED</string>
     <string name="strings_auto">STRINGS · AUTO DETECT</string>
     <string name="long_press_listen">LONG PRESS: LISTEN</string>

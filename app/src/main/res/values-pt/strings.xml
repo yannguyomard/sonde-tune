@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
 <resources>
-    <string name="support_desc">Apoiar o ACCORDe (opcional)</string>
+    <string name="support_desc">Apoiar o SONDe Tune (opcional)</string>
     <string name="settings">Configurações</string>
     <string name="mode_instrument">Instrumento</string>
     <string name="mode_chromatic">Cromático</string>
@@ -33,11 +33,15 @@
     <string name="sharps">Sustenidos ♯</string>
     <string name="flats">Bemóis ♭</string>
     <string name="tolerance">Tolerância “afinado”</string>
-    <string name="about" formatted="true">ACCORDe %s · gratuito, sem anúncios nem rastreamento. O som do microfone é analisado no celular e nunca é gravado nem enviado.</string>
-    <string name="support_title">Apoiar o ACCORDe</string>
+    <string name="about" formatted="true">SONDe Tune %s · gratuito, sem anúncios nem rastreamento. O som do microfone é analisado no celular e nunca é gravado nem enviado.</string>
+    <string name="support_title">Apoiar o SONDe Tune</string>
     <string name="support_body">O app é e continuará totalmente gratuito, com todas as funções. Se ele te ajuda, você pode contribuir no Tipeee com o valor que quiser. É totalmente opcional.</string>
     <string name="support_button">Contribuir no Tipeee</string>
-    <string name="thanks_title">Obrigado por usar o ACCORDe</string>
+    <string name="thanks_title">Obrigado por usar o SONDe Tune</string>
+    <string name="web_desc">Site do SONDe Tune</string>
+    <string name="web_title">SONDe Tune na web</string>
+    <string name="web_body">Novidades, download direto e código-fonte no site do projeto.</string>
+    <string name="web_button">Visitar o site</string>
     <string name="string_locked" formatted="true">CORDA %d · TRAVADA</string>
     <string name="strings_auto">CORDAS · DETECÇÃO AUTO</string>
     <string name="long_press_listen">SEGURAR: OUVIR</string>

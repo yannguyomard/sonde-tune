@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
 <resources>
-    <string name="support_desc">Soutenir ACCORDe (facultatif)</string>
+    <string name="support_desc">Soutenir SONDe Tune (facultatif)</string>
     <string name="settings">Réglages</string>
     <string name="mode_instrument">Instrument</string>
     <string name="mode_chromatic">Chromatique</string>
@@ -33,11 +33,15 @@
     <string name="sharps">Dièses ♯</string>
     <string name="flats">Bémols ♭</string>
     <string name="tolerance">Tolérance « juste »</string>
-    <string name="about" formatted="true">ACCORDe %s · gratuit, sans publicité, sans pistage. Le son du micro est analysé sur le téléphone et n\'est jamais enregistré ni envoyé.</string>
-    <string name="support_title">Soutenir ACCORDe</string>
+    <string name="about" formatted="true">SONDe Tune %s · gratuit, sans publicité, sans pistage. Le son du micro est analysé sur le téléphone et n\'est jamais enregistré ni envoyé.</string>
+    <string name="support_title">Soutenir SONDe Tune</string>
     <string name="support_body">L\'appli est et restera totalement gratuite, toutes fonctions comprises. Si elle vous rend service, vous pouvez participer sur Tipeee, du montant de votre choix. C\'est entièrement facultatif.</string>
     <string name="support_button">Participer sur Tipeee</string>
-    <string name="thanks_title">Merci d\'utiliser ACCORDe</string>
+    <string name="thanks_title">Merci d\'utiliser SONDe Tune</string>
+    <string name="web_desc">Site de SONDe Tune</string>
+    <string name="web_title">SONDe Tune sur le web</string>
+    <string name="web_body">Nouveautés, téléchargement direct et code source sur le site du projet.</string>
+    <string name="web_button">Visiter le site</string>
     <string name="string_locked" formatted="true">CORDE %d · VERROUILLÉE</string>
     <string name="strings_auto">CORDES · DÉTECTION AUTO</string>
     <string name="long_press_listen">APPUI LONG : ÉCOUTER</string>

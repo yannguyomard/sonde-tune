@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 /** Lissage des mesures brutes : filtre médian sur 5 trames, rejet des sauts d'octave isolés. */
 final class PitchTracker {

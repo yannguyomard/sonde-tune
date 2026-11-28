@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Généré par i18n/gen.py : modifier le script, pas ce fichier. -->
 <resources>
-    <string name="support_desc">Sostieni ACCORDe (facoltativo)</string>
+    <string name="support_desc">Sostieni SONDe Tune (facoltativo)</string>
     <string name="settings">Impostazioni</string>
     <string name="mode_instrument">Strumento</string>
     <string name="mode_chromatic">Cromatico</string>
@@ -33,11 +33,15 @@
     <string name="sharps">Diesis ♯</string>
     <string name="flats">Bemolle ♭</string>
     <string name="tolerance">Tolleranza «intonato»</string>
-    <string name="about" formatted="true">ACCORDe %s · gratuita, senza pubblicità né tracciamento. Il suono del microfono viene analizzato sul telefono e non viene mai registrato né inviato.</string>
-    <string name="support_title">Sostieni ACCORDe</string>
+    <string name="about" formatted="true">SONDe Tune %s · gratuita, senza pubblicità né tracciamento. Il suono del microfono viene analizzato sul telefono e non viene mai registrato né inviato.</string>
+    <string name="support_title">Sostieni SONDe Tune</string>
     <string name="support_body">L\'app è e resterà completamente gratuita, con tutte le funzioni. Se ti è utile, puoi contribuire su Tipeee con l\'importo che preferisci. È del tutto facoltativo.</string>
     <string name="support_button">Contribuisci su Tipeee</string>
-    <string name="thanks_title">Grazie per usare ACCORDe</string>
+    <string name="thanks_title">Grazie per usare SONDe Tune</string>
+    <string name="web_desc">Sito di SONDe Tune</string>
+    <string name="web_title">SONDe Tune sul web</string>
+    <string name="web_body">Novità, download diretto e codice sorgente sul sito del progetto.</string>
+    <string name="web_button">Visita il sito</string>
     <string name="string_locked" formatted="true">CORDA %d · BLOCCATA</string>
     <string name="strings_auto">CORDE · RILEVAMENTO AUTO</string>
     <string name="long_press_listen">TIENI PREMUTO: ASCOLTA</string>

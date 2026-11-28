@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 import android.content.Context;
 import android.content.res.ColorStateList;
@@ -39,6 +39,8 @@ final class Ui {
 
     /** Page Tipeee du créateur. */
     static final String TIPEEE_URL = "https://fr.tipeee.com/yanng";
+    /** Page d'accueil du projet (GitHub Pages) : seul lien externe de la version Play Store. */
+    static final String SITE_URL = "https://yannguyomard.github.io/sonde-tune/";
 
     static Typeface sans, sansBold, mono;
     private static float density, scaled;

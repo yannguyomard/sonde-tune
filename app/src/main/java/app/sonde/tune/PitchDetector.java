@@ -1,4 +1,4 @@
-package app.accorde.tuner;
+package app.sonde.tune;
 
 /**
  * Détection de hauteur par la méthode de McLeod (MPM) : fonction de différence carrée normalisée (NSDF),

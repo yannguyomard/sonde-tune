@@ -16,9 +16,9 @@
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher"
-        android:label="ACCORDe"
+        android:label="SONDe Tune"
         android:supportsRtl="false"
-        android:theme="@style/Theme.Accorde">
+        android:theme="@style/Theme.SondeTune">
         <activity
             android:name=".MainActivity"
             android:exported="true"
