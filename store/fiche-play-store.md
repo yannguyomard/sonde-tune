@@ -9,7 +9,7 @@ Tout ce qu'il faut coller dans la Play Console. Les limites de caractères sont 
 | App bundle | `app/build/outputs/bundle/playRelease/app-play-release.aab` (voir README pour le recompiler) |
 | Icône 512 × 512 | `store/icone-512.png` |
 | Image de présentation 1024 × 500 | `store/presentation-1024x500.png` |
-| Captures d'écran téléphone (2 à 8) | **À faire sur ton téléphone** : mode Instrument, une corde juste (onde verte), mode Chromatique, liste des accordages, réglages |
+| Captures d'écran téléphone (2 à 8) | `store/captures/capture-N-legende.png` (1080 × 1920, avec légende) ou `capture-N.png` (1080 × 2160, recadrage simple). Recréées par `python store/captures.py <projet> store/captures <captures…>` |
 
 Les visuels se régénèrent avec `python store/generer-visuels.py <dossier du projet>`.
 
