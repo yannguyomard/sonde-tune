@@ -1,0 +1,70 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Cle de signature Play Store : keystore/keystore.properties (hors Git, a sauvegarder !)
+def ksFile = rootProject.file('keystore/keystore.properties')
+def ks = new Properties()
+if (ksFile.exists()) ksFile.withInputStream { ks.load(it) }
+
+android {
+    namespace 'app.accorde.tuner'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'app.accorde.tuner'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    // direct : APK a partager soi-meme, avec le lien Tipeee.
+    // play   : version Google Play, sans lien de paiement externe.
+    flavorDimensions = ['distrib']
+    productFlavors {
+        direct {
+            dimension 'distrib'
+            buildConfigField 'boolean', 'SUPPORT_LINK', 'true'
+        }
+        play {
+            dimension 'distrib'
+            buildConfigField 'boolean', 'SUPPORT_LINK', 'false'
+        }
+    }
+
+    signingConfigs {
+        upload {
+            if (ksFile.exists()) {
+                storeFile rootProject.file(ks['storeFile'])
+                storePassword ks['storePassword']
+                keyAlias ks['keyAlias']
+                keyPassword ks['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            // cle Play Store si presente, sinon cle de debug (build d'un clone sans la cle)
+            signingConfig ksFile.exists() ? signingConfigs.upload : signingConfigs.debug
+        }
+    }
+
+    lint {
+        checkReleaseBuilds false   // lint n'est pas dans le cache hors ligne
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding 'UTF-8'
+    }
+}

@@ -1,0 +1,24 @@
+buildscript {
+    // Hors ligne : pour les bibliothèques Kotlin qu'AGP tire, prendre la version la plus récente déjà présente
+    // dans le cache Gradle local (rempli par un autre projet). Sans effet utile si la machine est en ligne.
+    def cache = new File(gradle.gradleUserHomeDir, 'caches/modules-2/files-2.1/org.jetbrains.kotlin')
+    configurations.classpath {
+        resolutionStrategy.eachDependency { details ->
+            if (details.requested.group == 'org.jetbrains.kotlin' && gradle.startParameter.offline) {
+                def dir = new File(cache, details.requested.name)
+                def versions = dir.isDirectory() ? dir.list().findAll { it ==~ /\d+\.\d+\.\d+/ } : []
+                if (versions && !versions.contains(details.requested.version)) {
+                    def best = versions.max { a, b ->
+                        def x = a.tokenize('.')*.toInteger(), y = b.tokenize('.')*.toInteger()
+                        x[0] <=> y[0] ?: x[1] <=> y[1] ?: x[2] <=> y[2]
+                    }
+                    details.useVersion(best)
+                }
+            }
+        }
+    }
+}
+
+plugins {
+    id 'com.android.application' version '9.5.0' apply false
+}
